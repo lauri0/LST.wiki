@@ -21,8 +21,8 @@ Prototüüp
 
 Rakenduse ülesseadmine testkeskkonda  
 Projektiplaan  
-Andmebaasi andmete esitamine (sh. JOIN lause)  
-Andmete salvestamine andmebaasi  
+Andmebaasi andmete esitamine (sh. JOIN lause)  (localhostis)  
+Andmete salvestamine andmebaasi  (localhostis)  
 
   
 ### 3. etapp 22.03  
