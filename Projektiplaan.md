@@ -2,7 +2,7 @@
 
 **Kasutatavad tehnoloogiad ja kodeerimiskeeled**
 
-Java, CSS, HTML, Javascript, AJAX, Apache Tomcat, PostgresQL, JSP, Servlet, Bootstrap. 
+Java, CSS, HTML, Javascript, AJAX, Apache Tomcat, PostgreSQL, JSP, Servlet, Bootstrap. 
 
 **Meeskonna ja rolli kirjeldus**
 
