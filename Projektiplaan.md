@@ -39,7 +39,7 @@ Andmete surumine (st. data push)
 Autentimine  
 AJAX kasutamine  
 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  
-Päringute arvu ja mahu piiramine 
+Päringute arvu ja mahu piiramine  
 AJAX viited (bookmarks)  
 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)  
 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)  
