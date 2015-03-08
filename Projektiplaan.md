@@ -1,7 +1,7 @@
 Projektiplaan
 
 1. Kodeerimiskeel Java, CSS, HTML, Javascript, AJAX, server Apache Tomcat, andmebaas MySQL (PostgresSQL), JSP, Servletid (?). 
-2. Rühmas ei ole veel rollid paika loksunud.  (?)
+2. Rühmas ei ole veel rollid paika loksunud.  (???)  Tööd teeme oma kodudes ja koosolekutel.  (???)
 3. Alljärgnev plaan on jaotatud etappide kaupa GitHubi tööülesannete halduslahenduse ["teetähistesse"](https://github.com/lauri0/LST/milestones).  
   
 ### 1. etapp  15.02  
