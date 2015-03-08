@@ -14,8 +14,8 @@ Meie meeskonnas ei ole konkreetset projektijuhti. Samuti ei ole kindlalt paika p
 Alljärgnev plaan on jaotatud etappide kaupa GitHubi tööülesannete halduslahenduse ["teetähistesse"](https://github.com/lauri0/LST/milestones). Alatest kolmandast etapist on ülesannete taga eelarvestatud ajakulu tundides.  
   
 ### 1. etapp  15.02  
-Rakenduse koodirepositooriumi üles seadmine  
-Prototüüp  
+Rakenduse koodirepositooriumi üles seadmine 0.5h  
+Prototüüp 8h  
   
 ### 2. etapp 08.03  
 
