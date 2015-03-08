@@ -19,10 +19,10 @@ Prototüüp
   
 ### 2. etapp 08.03  
 
-Rakenduse ülesseadmine testkeskkonda 4h
-Projektiplaan 2h
-Andmebaasi andmete esitamine (sh. JOIN lause)  (localhostis) 3h
-Andmete salvestamine andmebaasi  (localhostis) 3h
+Rakenduse ülesseadmine testkeskkonda 4h  
+Projektiplaan 2h  
+Andmebaasi andmete esitamine (sh. JOIN lause)  (localhostis) 3h  
+Andmete salvestamine andmebaasi  (localhostis) 3h  
 
   
 ### 3. etapp 22.03  
