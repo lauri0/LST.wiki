@@ -1,7 +1,13 @@
 Projektiplaan
 
-1. Kodeerimiskeel Java, CSS, HTML, Javascript, AJAX, server Apache Tomcat, andmebaas MySQL (PostgresSQL), JSP, Servletid (?). 
-2. Rühmas ei ole veel rollid paika loksunud.  (???)  Tööd teeme oma kodudes ja koosolekutel.  (???)
+**Kasutatavad tehnoloogiad ja kodeerimiskeeled**
+Java, CSS, HTML, Javascript, AJAX, Apache Tomcat, PostgresQL, JSP, Servlet, Bootstrap. 
+
+**Meeskonna ja rolli kirjeldus**
+Meie meeskonnas ei ole konkreetset projektijuhti. Samuti ei ole kindlalt paika pandud, et keegi tegeleks ainult loogikaga, ja keegi ainult front-endiga, kuna kõik tahavad enam-vähem kõiki aspekte tundma õppida. Samas võib töö käigus toimuda teatud spetsialiseerumine: keegi keskendub rohkem andmebaasisuhtlusele ja keegi uurib autentimise teemat, kuid siis tuleks ka teistele rühmakaaslastele selgitada, kuidas tema uuritud aspekt töötab. Ülesannete jaotamine toimub mõistlikult ja sõbralikult etapi raames. Saame kokku 1-2 korda nädalas, et arutada struktuurseid küsimusi, vaadata koos üle kood ja arutada ette tulnud probleeme. Suur osa koodi kirjutamisest toimub individuaalselt, kuid pidevalt Facebook'is suheldes ja teistele teada andes, millega keegi tegeleb. Üritame projektiga intensiivsemalt tegeleda alguses, tehes kindlasti 3. etapiks ära mitmed 4. etapi tehnilised võtted. Üritame vältida seda, et liiga palju jääks teha maikuuks.  
+
+
+
 3. Alljärgnev plaan on jaotatud etappide kaupa GitHubi tööülesannete halduslahenduse ["teetähistesse"](https://github.com/lauri0/LST/milestones).  
   
 ### 1. etapp  15.02  
