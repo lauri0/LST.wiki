@@ -1,1 +1,1 @@
-.
+Esialgse testi raport: https://app.loadimpact.com/load-test/c97aa150-17a9-496b-9574-8c1cc2736a6e
