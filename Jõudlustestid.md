@@ -2,5 +2,6 @@ J천udlustestid viisime l채bi Load Impacti abiga. Esimene test h천lmab pealehe k�
 
 M천lemad testid l채bis rakendus edukalt ning load time 체ldiselt 체le 300 millisekundi ei olnud.
 
-Esialgse testi raport: https://app.loadimpact.com/load-test/c97aa150-17a9-496b-9574-8c1cc2736a6e
+Pealehe testi raport: https://app.loadimpact.com/load-test/c97aa150-17a9-496b-9574-8c1cc2736a6e
+Statistika lehe testi raport: https://app.loadimpact.com/load-test/99b201b4-3155-4436-b96b-fbb6ca662e83
 
