@@ -62,6 +62,8 @@ Jõudlustestid
 
 Automaattestid: servletite testimine Mockito ja Junitiga. Andmebaasitestid. Veebilehitseja testimine, kasutades Seleniumi WerDriveri't. 
 
+Veebilehitseja edasi-tagasi nuppude tugi.
+
 
 
 
