@@ -55,7 +55,7 @@ Töö jooksul ilmnenud ülesanded ja võlgnevused
   
 ### 6. etapp 10.05  
 
-Jõudlustestid   
+* Jõudlustestid   
 
   
 ### 7. etapp 24.05  
