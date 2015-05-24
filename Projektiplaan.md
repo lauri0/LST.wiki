@@ -55,13 +55,12 @@ Töö jooksul ilmnenud ülesanded ja võlgnevused
   
 ### 6. etapp 10.05  
 
-Automaattestid  18h  
-Jõudlustestid  18h  
+Jõudlustestid   
 
   
 ### 7. etapp 24.05  
 
-Viimased silumised ja võlgnevuste likvideerimine.  
+Automaattestid: servletite testimine Mockito ja Junitiga. Andmebaasitestid. Veebilehitseja testimine, kasutades Seleniumi WerDriveri't. 
 
 
 
