@@ -60,7 +60,7 @@ Jõudlustestid
   
 ### 7. etapp 24.05  
 
-Automaattestid: servletite testimine Mockito ja Junitiga. Andmebaasitestid. Veebilehitseja testimine, kasutades Seleniumi WerDriveri't. 
+Automaattestid: servletite testimine Mockito ja Junitiga. Andmebaasitestid. Veebilehitseja testimine, kasutades Seleniumi WebDriveri't. 
 
 Veebilehitseja edasi-tagasi nuppude tugi.
 
