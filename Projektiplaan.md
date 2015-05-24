@@ -70,5 +70,7 @@ Töö jooksul ilmnenud ülesanded ja võlgnevused
 
 * URI-de korrektne kasutamine.
 
+* Vähendatud taustapildi mahtu 30 korda.
+
 
 
