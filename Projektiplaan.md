@@ -66,6 +66,9 @@ Veebilehitseja edasi-tagasi nuppude tugi.
 
 Veebilehitsejate tugi - toetatud veebilehitsejate versioonid peaksid moodustama vähemalt 60% veebilehitsejate levikust töölaual ja mobiilsetes seadmetes. Toetudes http://www.w3schools.com/browsers/browsers_stats.asp esitatud statistikale, toetame Firefoxi ja Chrome'i, mis 2015. aasta aprilli seisuga moodustavad 85,5% turuosast. 
 
+POST, GET, PUT, HEAD jt. käskude korrektne kasutamine.
+
+URI-de korrektne kasutamine.
 
 
 
